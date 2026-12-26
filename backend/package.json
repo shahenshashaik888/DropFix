@@ -1,0 +1,37 @@
+{
+  "name": "dellivery-ndr-rescue-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "import:pilot": "node src/jobs/importPilotData.js",
+    "seed": "node src/jobs/seed.js",
+    "eval": "node ../tests/evaluation/runEvaluation.js",
+    "test": "node --test ../tests/unit/*.test.js ../tests/integration/*.test.js",
+    "prisma:generate": "prisma generate --schema=../prisma/schema.prisma",
+    "prisma:migrate": "prisma migrate deploy --schema=../prisma/schema.prisma",
+    "sync:tms": "node src/jobs/syncFromTms.js",
+    "eval:all": "node ../tests/evaluation/runAll.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "socket.io": "^4.8.1",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "prisma": "^6.4.1"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

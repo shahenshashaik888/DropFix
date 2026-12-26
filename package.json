@@ -1,0 +1,18 @@
+{
+  "name": "dellivery-ndr-rescue",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-Powered Failed Delivery Recovery Platform for Dellivery",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:backend": "npm --prefix backend start",
+    "build:frontend": "npm --prefix frontend run build",
+    "import:pilot": "npm --prefix backend run import:pilot",
+    "seed": "npm --prefix backend run seed",
+    "eval": "npm --prefix backend run eval",
+    "test": "npm --prefix backend test"
+  }
+}
