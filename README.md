@@ -1,4 +1,4 @@
-# Dellivery NDR Rescue — AI-Powered Failed Delivery Recovery Platform
+# DropFix (Dellivery NDR Rescue) — AI-Powered Failed Delivery Recovery Platform
 
 Full-stack logistics recovery platform built for **Dellivery** to rescue failed first-attempt Cash-on-Delivery (NDR) shipments via multilingual AI WhatsApp-style conversations, reliable idempotent TMS write-back, live operations console, and analytics.
 
@@ -39,3 +39,10 @@ npm --prefix backend test
 npm --prefix backend run eval       # original lenient harness (300 samples)
 npm --prefix backend run eval:all   # honest: lenient + strict on 300, 50 unseen, 40 adversarial
 ```
+
+## Contributing & Security
+- See [CONTRIBUTING.md](CONTRIBUTING.md) for local setup, checks, and PR guidelines.
+- See [SECURITY.md](SECURITY.md) for reporting vulnerabilities and secret-handling rules.
+
+## License
+Distributed under the [MIT License](LICENSE).
